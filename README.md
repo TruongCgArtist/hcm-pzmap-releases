@@ -4,6 +4,8 @@ Bản đồ Thành phố Hồ Chí Minh cho **Project Zomboid Build 42**, làm t
 
 Tải bản mới nhất ở mục **[Releases](../../releases)** bên phải trang này.
 
+**Ủng hộ tác giả / Support the map:** [paypal.me/truongcgartist](https://paypal.me/truongcgartist) - cảm ơn bạn!
+
 ## Cài đặt (1 người)
 
 1. Tải file `.zip` ở trang Releases.
@@ -27,3 +29,4 @@ Tải bản mới nhất ở mục **[Releases](../../releases)** bên phải tr
 
 - Dữ liệu bản đồ: © OpenStreetMap contributors, Overture Maps; dấu nhà: Google Open Buildings, Microsoft Global ML Building Footprints (ODbL).
 - Bản đồ dùng đồ vật có sẵn trong game, không cần mod khác.
+- Ủng hộ tác giả: [paypal.me/truongcgartist](https://paypal.me/truongcgartist)
